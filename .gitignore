@@ -1,0 +1,19 @@
+# Godot 4+ specific ignores
+.godot/
+.nomedia
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+*.tmp
+
+# Mono-specific ignores
+.mono/
+
+# OS/editor noise
+*.swp
+*~
+.DS_Store
+.idea/
+.vscode/
